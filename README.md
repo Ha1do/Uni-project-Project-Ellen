@@ -17,11 +17,3 @@ The project may rely on a custom university library (not included here), which c
 Contains bugs that were intentionally left or created to pass automated testing and grading requirements
 
 Project was graded and accepted as a working implementation under course rules
-
-⚠️ Notes
-
-The game might not run properly without the potential university-provided library
-
-Some issues are known but were required for successful evaluation
-
-P.s. I just copied the files from my university repository to this one.
